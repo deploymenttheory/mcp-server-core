@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/deploymenttheory/agentweave-harness v1.0.0
 	github.com/google/jsonschema-go v0.4.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	go.opentelemetry.io/proto/otlp v1.11.1
 	golang.org/x/net v0.59.0
 	golang.org/x/text v0.42.0
